@@ -1,0 +1,15 @@
+/.lake/
+/verification/
+/OneBit/AxiomAudit.lean
+*.olean
+*.ilean
+*.pyc
+__pycache__/
+.DS_Store
+/simulator/onebit_sim
+/simulator/test_basis
+/simulator/*.json
+/simulator/*.sqlite*
+/simulator/results/
+/simulator/validation/
+/simulator/campaigns/
